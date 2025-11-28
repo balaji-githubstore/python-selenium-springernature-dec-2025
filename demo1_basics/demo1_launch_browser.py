@@ -1,7 +1,7 @@
 import time
 
 from selenium import webdriver
-
+# launch browser
 driver=webdriver.Chrome()
 driver1=webdriver.Chrome()
 
