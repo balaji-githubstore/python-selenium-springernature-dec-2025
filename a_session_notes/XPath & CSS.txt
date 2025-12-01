@@ -9,14 +9,68 @@ Relative XPath
 //tagname[text()='']
 
 
-Contains
+Contains 
 //tagname[contains(@attribute,'')]
 //tagname[contains(text(),'')]
 
 
+text() --> may not work in some application with whitespace before/after text
+
+normalize-space
+//tagname[normalize-space()='']
+//span[normalize-space()='Visit Our Support Center']
+
+Grouping of XPath - starts at 1
+(//div[@class='alert alert-danger'])[3]
+
+
+Upload
+//input[@type='file']
+
+And-or 
+//tagname[@attribute='' and @attribute='']
+//span[normalize-space()='Visit Our Support Center' and @class='subnav-title']
+
+
+parent-child
+
+child - //form[@id='login_form1']/div/div/input
+
+ancestor-descendant
+
+
+descendant (any child) -- 
+//form[@id='login_form1']/descendant::input[@id='authUser']
+or 
+//form[@id='login_form1']//input[@id='authUser']
+
+following(below)-preceding
+
+//tagname[@attribute='']/following::tagname
+//input[@name='UserEmail']/following::div[@class='checkbox-ui']
+
+
+following-sibling
+
+
+
+
 Example: Verify in chrome - ctrl+f 
 //input[@value='-1']
-
 //label[text()='Custom']
-
 //input[contains(@id,'UserFirst')]
+//div[text()='I have a Corporate Account']
+//div[contains(text(),'a Corporate Account')]
+//b[contains(text(),'phpMyAd')]
+
+//div[@class='alert alert-danger']
+
+//frame[@name='login_page']
+//frame[contains(@src,'RSNBLogin')]
+
+
+//div[@class='checkbox-ui']
+
+//span[contains(text(),'Visit Our Support Center')]
+(//span[normalize-space()='Visit Our Support Center'])[2]
+

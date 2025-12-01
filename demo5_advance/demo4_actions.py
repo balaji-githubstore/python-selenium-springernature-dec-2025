@@ -13,7 +13,7 @@ driver.maximize_window()
 driver.implicitly_wait(10)
 
 
-driver.get("https://www.google.com/")
+driver.get("https://www.malaysiaairlines.com/us/en/home.html")
 
 
 action=webdriver.ActionChains(driver)

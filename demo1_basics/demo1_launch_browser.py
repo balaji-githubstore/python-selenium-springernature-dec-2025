@@ -9,6 +9,7 @@ driver.get("https://www.facebook.com/")
 
 driver1.get("https://www.google.com/")
 
+
 print(driver.title)
 
 print(driver1.title)

@@ -10,7 +10,7 @@ from selenium.webdriver.chrome.service import Service
 service_obj=Service(executable_path=r"C:\Users\HI\Downloads\chromedriver-win64\chromedriver-win64\chromedriver.exe")
 driver = webdriver.Chrome(service=service_obj)
 driver.maximize_window()
-driver.implicitly_wait(20)
+driver.implicitly_wait(0)
 
 driver.get("https://www.facebook.com/")
 
