@@ -15,6 +15,11 @@ driver.get("https://datatables.net/extensions/select/examples/checkbox/checkbox.
 for i in range(1,11):
     actual_name1 = driver.find_element(By.XPATH, f"//table[@id='example']/tbody/tr[{i}]/td[2]").text
     print(actual_name1)
+    if actual_name1=="Brenden Wagner":
+        driver.find_element(By.XPATH, f"//table[@id='example']/tbody/tr[{i}]/td[1]").click()
+        break
+
+
 
 
 
